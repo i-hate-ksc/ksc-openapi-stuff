@@ -10,8 +10,8 @@
 
 | Папка | Назначение | Статус |
 |---|---|---|
-| [`export-group-hierarchy`](export-group-hierarchy/) | Выгрузка дерева групп администрирования в TXT и CSV | Проверен на реальном сервере KSC |
-| [`find-installed-software`](find-installed-software/) | Поиск хостов с указанным сторонним ПО | Проверен на реальном сервере KSC; GUI планируется |
+| [`export-group-hierarchy`](export-group-hierarchy/) | Выгрузка дерева групп администрирования в TXT и CSV |
+| [`find-installed-software`](find-installed-software/) | Поиск хостов с указанным сторонним ПО. GUI планируется |
 
 Подробная настройка и описание результата находятся в README соответствующего инструмента.
 
