@@ -8,8 +8,8 @@
 
 ## Инструменты
 
-| Папка | Назначение | Статус |
-|---|---|---|
+| Папка | Назначение |
+|---|---|
 | [`export-group-hierarchy`](export-group-hierarchy/) | Выгрузка дерева групп администрирования в TXT и CSV |
 | [`find-installed-software`](find-installed-software/) | Поиск хостов с указанным сторонним ПО. GUI планируется |
 
