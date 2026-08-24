@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+
+# Логи и результаты работы
+*.log
+*_logs.txt
+ksc_group_hierarchy.txt
+ksc_group_hierarchy.csv
+ksc_software_inventory.txt
+ksc_software_inventory.csv
+
+# Сертификаты и ключи
+*.cer
+*.crt
+*.pem
+*.pfx
+*.p12
+*.key
+
+# Будущая сборка EXE
+build/
+dist/
+*.spec
+
+# Настройки редакторов
+.vscode/
+.idea/
